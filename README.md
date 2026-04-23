@@ -31,8 +31,6 @@ Our challenge was to model and analyze:
 ## Contents
 
 - **Report PDF:** Full write-up of methodology, assumptions, modeling framework, and conclusions.  
-- **Data & Analysis Files:** Supporting datasets, preprocessing steps, and simulation outputs.  
-- **Presentation Materials (if included):** Summary visuals and key insights.
 
 ## About the M3 Challenge
 
